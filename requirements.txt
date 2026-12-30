@@ -1,0 +1,9 @@
+# Create: python3.12 -m venv venv-nemo
+#   venv-nemo/bin/pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu130
+# torch==2.13.0+cu130 is not on PyPI; the cu130 index above is required.
+# Versions sampled from vic-studio live venv-nemo 2026-12-30.
+numpy==2.4.6
+torch==2.13.0+cu130
+transformers==5.14.1
+faster-whisper>=1.0.0
+# Glossary relisten uses system /usr/bin/python3 + openai-whisper (~/.cache/whisper), not this venv.

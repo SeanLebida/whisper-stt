@@ -1,0 +1,40 @@
+# Runtime / secrets
+venv-nemo/
+.env
+*.pem
+*.key
+
+# Models and caches (download at runtime)
+models/
+*.nemo
+*.pt
+*.bin
+*.onnx
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Hugging Face / torch caches
+.cache/
+hub/
+
+# Audio and voice data
+voice-dataset/
+*.wav
+*.flac
+*.mp3
+
+# Nested overlay repo (separate SeanLebida/whisper-overlay)
+whisper-overlay/
+
+# Legacy RealtimeSTT tree (not used by nemotron-stt-server.py)
+RealtimeSTT/
+
+# CodeGraph local index
+.codegraph/
+
+# Editor / OS
+.DS_Store
+*~
